@@ -1,0 +1,157 @@
+// Mock data for preview mode
+export const mockUser = {
+  id: "0x1234567890123456789012345678901234567890",
+  internal_balance: 250,
+  lifetime_wagered: 500,
+  lifetime_won: 380,
+  total_score: 145,
+  year_score: 85,
+  referral_code: "EASY123456",
+}
+
+export const mockRound = {
+  id: "round-001",
+  round_number: 1,
+  start_date: "2025-01-07",
+  end_date: "2025-01-14",
+  status: "upcoming",
+  total_entries: 342,
+  prize_pool: 3420,
+  matches: [
+    {
+      id: "match-001",
+      match_number: 1,
+      team_a: "Kansas City Chiefs",
+      team_b: "Buffalo Bills",
+      league: "NFL",
+      scheduled_time: "2025-01-12T23:30:00Z",
+      home_score: null,
+      away_score: null,
+    },
+    {
+      id: "match-002",
+      match_number: 2,
+      team_a: "Detroit Lions",
+      team_b: "Washington Commanders",
+      league: "NFL",
+      scheduled_time: "2025-01-12T20:00:00Z",
+      home_score: null,
+      away_score: null,
+    },
+    {
+      id: "match-003",
+      match_number: 3,
+      team_a: "San Francisco 49ers",
+      team_b: "Green Bay Packers",
+      league: "NFL",
+      scheduled_time: "2025-01-12T16:30:00Z",
+      home_score: null,
+      away_score: null,
+    },
+    {
+      id: "match-004",
+      match_number: 4,
+      team_a: "Philadelphia Eagles",
+      team_b: "Tampa Bay Buccaneers",
+      league: "NFL",
+      scheduled_time: "2025-01-12T13:00:00Z",
+      home_score: null,
+      away_score: null,
+    },
+    {
+      id: "match-005",
+      match_number: 5,
+      team_a: "Los Angeles Rams",
+      team_b: "Seattle Seahawks",
+      league: "NFL",
+      scheduled_time: "2025-01-12T20:00:00Z",
+      home_score: null,
+      away_score: null,
+    },
+    {
+      id: "match-006",
+      match_number: 6,
+      team_a: "Baltimore Ravens",
+      team_b: "Houston Texans",
+      league: "NFL",
+      scheduled_time: "2025-01-12T13:00:00Z",
+      home_score: null,
+      away_score: null,
+    },
+  ],
+}
+
+export const mockBets = [
+  {
+    id: "bet-001",
+    masked_address: "0x1234...5678",
+    ticket_count: 2,
+    total_cost: 20,
+    picks: [
+      { match_id: "match-001", predicted_home: 24, predicted_away: 19 },
+      { match_id: "match-002", predicted_home: 28, predicted_away: 14 },
+      { match_id: "match-003", predicted_home: 21, predicted_away: 7 },
+      { match_id: "match-004", predicted_home: 31, predicted_away: 14 },
+      { match_id: "match-005", predicted_home: 20, predicted_away: 17 },
+      { match_id: "match-006", predicted_home: 27, predicted_away: 19 },
+    ],
+    final_score: 45,
+    total_prize: 0,
+    created_at: "2025-01-07T10:00:00Z",
+  },
+  {
+    id: "bet-002",
+    masked_address: "0x9876...4321",
+    ticket_count: 1,
+    total_cost: 10,
+    picks: [
+      { match_id: "match-001", predicted_home: 27, predicted_away: 24 },
+      { match_id: "match-002", predicted_home: 26, predicted_away: 10 },
+      { match_id: "match-003", predicted_home: 20, predicted_away: 10 },
+      { match_id: "match-004", predicted_home: 30, predicted_away: 13 },
+      { match_id: "match-005", predicted_home: 19, predicted_away: 20 },
+      { match_id: "match-006", predicted_home: 26, predicted_away: 18 },
+    ],
+    final_score: 30,
+    total_prize: 0,
+    created_at: "2025-01-07T14:30:00Z",
+  },
+]
+
+export const mockPrizes = [
+  {
+    id: "prize-001",
+    masked_address: "0x5555...6666",
+    amount: 850,
+    score_tier: "jackpot",
+    ticket_count: 1,
+    created_at: "2025-01-06T09:00:00Z",
+  },
+  {
+    id: "prize-002",
+    masked_address: "0x7777...8888",
+    amount: 280,
+    score_tier: "tier2",
+    ticket_count: 2,
+    created_at: "2025-01-06T09:05:00Z",
+  },
+]
+
+export const mockWithdrawals = [
+  {
+    id: "wd-001",
+    masked_address: "0x9999...1111",
+    amount: 150,
+    status: "completed",
+    requested_at: "2025-01-05T10:00:00Z",
+    completed_at: "2025-01-05T14:00:00Z",
+  },
+  {
+    id: "wd-002",
+    masked_address: "0x2222...3333",
+    amount: 75,
+    status: "pending",
+    requested_at: "2025-01-06T15:00:00Z",
+    completed_at: null,
+  },
+]
